@@ -5,7 +5,7 @@ class Claudeterm < Formula
   url "ssh://git@github.com/0xnicholasy/claude-code-terminal.git",
       using:    :git,
       tag:      "v0.1.12",
-      revision: "fc9999a68ea71cb776fe0f14dde4d9a394a3ee82"
+      revision: "9f03b91d0aa8de09038795bb5fc0ff08b076feb9"
   head "ssh://git@github.com/0xnicholasy/claude-code-terminal.git", branch: "main", using: :git
 
   depends_on xcode: ["16.0", :build]
